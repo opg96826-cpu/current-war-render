@@ -1,0 +1,95 @@
+name: Render The Current War (50 Ubuntu Runners)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install audio dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy
+      - name: Generate score, SFX, duck and normalize audio
+        run: python3 scripts/sound.py shots.json --audio-only mixed_audio.m4a
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mixed-audio
+          path: mixed_audio.m4a
+          retention-days: 2
+
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9,
+                10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+                20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+                30, 31, 32, 33, 34, 35, 36, 37, 38, 39,
+                40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy pillow
+      - name: Render chunk ${{ matrix.chunk }} / 50
+        env:
+          CHUNK: ${{ matrix.chunk }}
+          CHUNKS: 50
+          CRF: "22"
+          PRESET: "medium"
+        run: python3 scripts/render.py shots.json video chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: chunk-${{ matrix.chunk }}.mp4
+          retention-days: 2
+
+  merge:
+    needs: [render, audio]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: mixed-audio
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Concatenate chunks, mux audio, and run QC
+        run: |
+          ls chunk-*.mp4 | sort -V > list.txt
+          echo "Chunks downloaded: $(wc -l < list.txt)"
+          test "$(wc -l < list.txt)" -eq 50
+          sed -i "s/^/file '/; s/$/'/" list.txt
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i mixed_audio.m4a -map 0:v -map 1:a -c:v copy -c:a copy -movflags +faststart -shortest the-current-war.mp4
+          echo "=== FFPROBE ==="
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,duration -of default=noprint_wrappers=1 the-current-war.mp4
+          echo "=== VOLUMEDETECT ==="
+          ffmpeg -i the-current-war.mp4 -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+          echo "=== QC CONTACT SHEET ==="
+          ffmpeg -y -v error -i the-current-war.mp4 -vf "fps=1/12,scale=320:-2,tile=8x7" -frames:v 1 qc_sheet.jpg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: |
+            the-current-war.mp4
+            qc_sheet.jpg
+            credits.json
+          retention-days: 7

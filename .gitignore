@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+transcribe.log
+preview.jpg
+preview_*.jpg
+sources_sheet*.jpg
+qc_sheet*.jpg
+video_noaudio.mp4
+chunk-*.mp4
+silent.mp4
+mixed_audio.m4a
+the-current-war.mp4
+_mix.f32
+list.txt
+*.log

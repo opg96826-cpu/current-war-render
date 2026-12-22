@@ -1,0 +1,104 @@
+Before there was electricity, there was fire.
+For ten thousand years of human history, when the sun went down, the world went dark. Cities huddled around kerosene, coal gas, and flickering tallow—a dim, amber haze that smelled of sulfur and burned down whole neighborhoods every winter.
+To live at night was to borrow light from flames.
+
+Then, on a humid Monday afternoon in September of 1882, a thirty-five-year-old inventor stood inside the headquarters of J.P. Morgan on Wall Street. He was wearing a wrinkled black suit, his hands stained with machine oil, and his pocket watch ticked toward three o’clock.
+
+Across town, on Pearl Street, six massive steam-driven dynamos—nicknamed “Jumbos”—were spinning inside a converted four-story warehouse. Coal roared in the basement boilers. Copper rods hummed beneath the cobblestones.
+
+At exactly three p.m., Thomas Alva Edison pulled a switch.
+And inside Morgan’s office—without a match, without smoke, without a flicker—four hundred glass bulbs burst into steady golden light.
+
+The newspapers called it a miracle. Investors called it the future.
+But what almost no one understood on that afternoon was that Edison had just fired the opening shot in the fiercest industrial war of the nineteenth century—a war not over whether the world would be electrified, but over how the current would flow.
+
+To understand why Thomas Edison fought so ruthlessly to keep control of electricity, you have to understand what Menlo Park had already made him.
+He wasn’t just an inventor. He was the world’s first modern tech titan. The press called him the Wizard of Menlo Park—a man who promised to deliver “a minor invention every ten days and a big thing every six months or so.”
+
+By the early 1880s, Edison had given the world the phonograph, improved the telegraph, and perfected a practical incandescent light bulb. Backed by J.P. Morgan and the Vanderbilt family, he formed the Edison Electric Illuminating Company with one sweeping ambition: to wire every home, every factory, and every street corner in America.
+
+His system ran on Direct Current—DC.
+Think of Direct Current like water flowing steadily down a river in one direction. Electrons leave the power station, travel down a wire, light a bulb, and return to the station.
+
+At low voltage—around 110 volts—it was safe enough to bring inside a living room. It worked wonderfully in dense urban neighborhoods like Wall Street. And it made Edison a fortune.
+
+Except for one brutal law of physics.
+Electricity loses pressure—voltage—as it travels through wire, radiating away as wasted heat. With Edison’s low-voltage Direct Current, power could only travel about half a mile to a mile before the bulbs at the end of the line turned dim and orange.
+
+To power a city the size of New York, Edison would have to build a roaring, coal-burning power plant on almost every square mile of land—tearing up streets, laying miles of enormously thick, prohibitively expensive copper cable, and locking out every small town in rural America.
+
+Edison knew this. His engineers knew it.
+They simply assumed there was no better way.
+
+Enter two men who saw what Edison refused to see.
+
+The first was George Westinghouse, a Pittsburgh industrialist with a walrus mustache, a booming laugh, and a fierce hatred of monopolies. Westinghouse had already made millions inventing the railway air brake—the device that stopped speeding trains from tearing off the tracks—and building Pittsburgh’s natural gas pipeline network.
+
+He understood networks. He understood distance.
+And when he looked at Edison’s half-mile limit, he didn’t see a law of nature. He saw a business opportunity.
+
+Westinghouse began investing in a radically different technology: Alternating Current—AC.
+Instead of pushing electrons steadily in one direction, Alternating Current reverses direction dozens of times every second.
+
+On its own, that sounds chaotic. But AC has a superpower: the transformer.
+With a transformer, you can step electricity up to thousands of volts to shoot it across miles of thin, cheap wire with almost no loss—and then step it down again to a safe 110 volts right before it enters a house.
+
+In March of 1886, in the quiet town of Great Barrington, Massachusetts, Westinghouse’s engineers lit up twenty-three businesses and offices from a generator nearly a mile away—a distance that would have choked Edison’s system.
+
+There was only one missing piece: a reliable motor that could run on Alternating Current. Without a motor, AC could light lamps—but it couldn’t turn factory gears, run streetcars, or power the industrial age.
+
+That piece arrived on a steamship in 1884, carrying four cents in his pocket, a book of poetry, and a letter of introduction addressed to Thomas Edison.
+His name was Nikola Tesla.
+
+Tesla had worked briefly for Edison in New York. The two clashed almost immediately. Edison was an empiricist—trial, error, sweat, and ninety-nine percent perspiration. Tesla was a visionary who built entire machines inside his head before touching a single wrench. When Edison dismissed Tesla’s Alternating Current ideas as “utterly impractical,” Tesla walked out—and spent months digging ditches in Manhattan just to stay alive.
+
+In 1888, Tesla stood before the American Institute of Electrical Engineers and unveiled his polyphase induction motor. No brushes. No sparks. Just a rotating magnetic field turning steel smoothly in silence.
+
+George Westinghouse bought the patents almost immediately.
+Now he didn’t just have a cheaper way to move light. He had the blueprint for an entire continent’s power grid.
+
+Thomas Edison did not concede.
+As Westinghouse won contract after contract—undercutting Edison’s bids in Buffalo, Pittsburgh, and Denver—the Wizard of Menlo Park realized he was losing the battle of economics.
+
+So he changed the battlefield.
+If he couldn’t beat Alternating Current with math, he would beat it with fear.
+
+In the late 1880s, New York City’s skyline was tangled with overhead telegraph, telephone, and high-voltage arc-lighting wires. Linemen occasionally touched live cables and fell dead in the streets. It was a real danger—and Edison’s camp amplified it into a full-scale panic.
+
+Edison’s company published an eighty-four-page pamphlet titled A Warning from the Edison Electric Light Company, listing fatal electrical accidents in grim detail. Around the same time, an engineer named Harold Brown—secretly financed and encouraged by Edison’s laboratory in West Orange—began staging horrifying public demonstrations, using Alternating Current to show the press how lethal high voltage could be.
+
+Then came the darkest chapter of the war.
+In 1888, New York State passed a law replacing hanging with a supposedly more humane method of execution: electricity. A state commission quietly asked Edison which current would be deadliest.
+
+Edison—who had publicly opposed the death penalty—gave them one name: Westinghouse.
+
+Behind closed doors, Harold Brown quietly bought three secondhand Westinghouse AC generators and sold them to the state. Edison even campaigned to coin a new verb for being executed by electricity: “to be Westinghoused.”
+
+On August 6, 1890, at Auburn Prison, the state carried out the first execution by electric chair. It was horribly botched—requiring two surges of current over eight agonizing minutes. A reporter in the room wrote that it was “an awful spectacle, far worse than hanging.”
+
+George Westinghouse was appalled. “They would have done better using an axe,” he told the press.
+For a brief moment, Edison’s smear campaign seemed to work. Wall Street grew nervous. Investors whispered that Westinghouse was finished.
+
+The war could only be settled on a stage too big for rumors to hide.
+In 1893, Chicago prepared to host the World’s Columbian Exposition—a gleaming monument to American progress celebrating the four-hundredth anniversary of Columbus’s voyage.
+
+Organizers planned to call it the White City: two hundred neoclassical palaces rising from Lake Michigan, draped in white plaster and waiting to be illuminated with more electric lights than any single city on Earth had ever seen.
+
+The contract to light the Fair was worth a fortune—and far more in prestige.
+
+By now, Edison’s own empire had been swept aside in a brutal Wall Street merger engineered by J.P. Morgan, creating General Electric. Still, GE bid to light the Fair for roughly one million dollars—counting on its patents to lock Westinghouse out of the light-bulb market.
+
+George Westinghouse bid $399,000.
+
+He won the contract—and when General Electric sued to block him from using Edison’s patented light bulb, Westinghouse’s engineers simply invented a brand-new, two-piece “stopper” lamp in time for opening night.
+
+On the evening of May 1, 1893, President Grover Cleveland pressed a golden telegraph key.
+In an instant, one hundred thousand incandescent bulbs roared to life across the lagoon. Searchlights swept the clouds. The White City glowed like something dropped out of the sky.
+
+More than twenty-seven million visitors walked through the Fair over the next six months. They rode the world’s first Ferris wheel. They stared at Tesla’s spinning brass egg. And every single one of them went home knowing that Alternating Current wasn’t a monster. It was the future.
+
+Three years later, in November of 1896, Westinghouse and Tesla finished what many considered impossible: harnessing the roaring power of Niagara Falls to generate electricity—and transmitting it twenty-two miles away to light the city of Buffalo.
+
+The Current War was over. Alternating Current won the grid—carrying power hundreds of miles from dams, turbines, and reactors straight into the walls of your home.
+
+Yet in a quiet twist of history, Direct Current never truly disappeared. Every smartphone in your pocket, every laptop on your desk, every solar panel and electric vehicle battery runs on Edison’s DC—converted down from Tesla and Westinghouse’s AC.
